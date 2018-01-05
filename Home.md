@@ -3,7 +3,7 @@ SAYA Products Wiki
 
 ## Directory
 1. SAYA Gateway (Meter)
-    * Setup 
+    * [Setup](https://github.com/spoojary02/Publish/wiki/SAYA-Gateway-Setup)
     * Usage
 2. SAYA Sprinkler
     * Setup
